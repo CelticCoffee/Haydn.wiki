@@ -46,4 +46,13 @@ Once the tools are installed, use the following gulp tasks (and look at the gulp
     # deploys to github pages
     $ gulp deploy
 
+# How to clone the repo and initialize your local clone
+
+After cloning the repo, you need to install the node and bower packages as specified in the repo's manifest files using the following commands
+
+    $ git clone git@github.com:CelticCoffee/Haydn.git
+    $ cd Haydn
+    $ npm install
+    $ bower install
+    $ gulp serve
 
