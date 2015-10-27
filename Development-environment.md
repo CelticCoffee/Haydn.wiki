@@ -30,13 +30,23 @@ The site was scaffolded with yeoman, so it has a number of things already built 
 
 The tools all install with node package manager
 
-<code>
-# the basics
-$ npm install -g bower node-sass autoprefixer
 
-# the task manager and plugins
-$ npm install gulp --save-dev
-$ npm install gulp-autoprefixer --save-dev
-$ npm install gulp-sass --save-dev
-$ npm install gulp-gh-pages --save-dev
-</code>
+    # the basics
+    $ npm install -g bower node-sass autoprefixer
+
+    # the task manager and plugins
+    $ npm install gulp --save-dev
+    $ npm install gulp-autoprefixer --save-dev
+    $ npm install gulp-sass --save-dev
+    $ npm install gulp-gh-pages --save-dev
+
+Once the tools are installed, use the following gulp tasks (and look at the gulp file to see more tasks)
+
+    # builds, starts server, opens browser, and sets up watchers
+    $ gulp serve
+
+    # deploys to github pages
+    $ gulp deploy
+
+
+
