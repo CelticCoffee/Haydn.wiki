@@ -6,8 +6,7 @@ Currently, the tool chain is focused on the front end:
 * sass - for css preprocessing
 * autoprefixer - for handling varieties of browsers
 
-
-I'll put a little tutorial with some references here.
+Uses git large file storage (https://git-lfs.github.com/)
 
 See the slide decks
 
@@ -30,7 +29,6 @@ The site was scaffolded with yeoman, so it has a number of things already built 
 
 The tools all install with node package manager
 
-
     # the basics
     $ npm install -g bower node-sass autoprefixer
 
@@ -47,6 +45,5 @@ Once the tools are installed, use the following gulp tasks (and look at the gulp
 
     # deploys to github pages
     $ gulp deploy
-
 
 
