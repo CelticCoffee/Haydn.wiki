@@ -1,1 +1,7 @@
 Welcome to the Haydn development notes wiki!
+
+
+# Dissecting the PSD.
+
+0. Two video elements are unlinked. Can't tell which yet
+0. Questrial Regular font is missing from my system. PS wants to resolve the font and alternatively suggests getting the font from Typekit but doesn't it on typekit.com. It's (Questrial Normal 400) available on the Google Fonts web site. It's available for download here [http://www.fontsquirrel.com/fonts/questrial](http://www.fontsquirrel.com/fonts/questrial)
