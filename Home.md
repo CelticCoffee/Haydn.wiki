@@ -10,7 +10,5 @@ Welcome to the Haydn development notes wiki!
 
 ![](https://www.evernote.com/l/AAKNom4AkLNGMZxMJL70xMvCd_Qt1y6tlmcB/image.png)
 ![](https://www.evernote.com/l/AAIS3jhlMx5FALRTPAWv6SBZkoCBnXciz9sB/image.png)
-https://www.evernote.com/l/AAIS3jhlMx5FALRTPAWv6SBZkoCBnXciz9s)
-![](https://www.evernote.com/l/AAIwamHuPbdElYrmLzL14d_SVe66qwlbPpw)
-![](https://www.evernote.com/l/AAJWjE-S8cZD1YOtJBnnW3tdwtkVUFtKLqM)
-
+![](https://www.evernote.com/l/AAIwamHuPbdElYrmLzL14d_SVe66qwlbPpwB/image.png)
+![](https://www.evernote.com/l/AAJWjE-S8cZD1YOtJBnnW3tdwtkVUFtKLqMB/image.png)
