@@ -8,8 +8,9 @@ Welcome to the Haydn development notes wiki!
 0. Exporting the layers as files. This takes an amazingly long time. First doing PNG's then JPEG's so we can see which file type is best suited to the content.
 0. Using [this guide](https://github.com/CelticCoffee/Haydn/blob/master/doc/IMGS/Microsite_Piano_Home_layout.jpg) for laying out the site in Bootstrap.With one or two exceptions, it fits well in a 12 column grid. Here are some screencaps. the guide-amended PSD is in dropbox.
 
-![](https://www.evernote.com/l/AAKNom4AkLNGMZxMJL70xMvCd_Qt1y6tlmc)
-![](https://www.evernote.com/l/AAIS3jhlMx5FALRTPAWv6SBZkoCBnXciz9s)
+![](https://www.evernote.com/l/AAKNom4AkLNGMZxMJL70xMvCd_Qt1y6tlmcB/image.png)
+![](https://www.evernote.com/l/AAIS3jhlMx5FALRTPAWv6SBZkoCBnXciz9sB/image.png)
+https://www.evernote.com/l/AAIS3jhlMx5FALRTPAWv6SBZkoCBnXciz9s)
 ![](https://www.evernote.com/l/AAIwamHuPbdElYrmLzL14d_SVe66qwlbPpw)
 ![](https://www.evernote.com/l/AAJWjE-S8cZD1YOtJBnnW3tdwtkVUFtKLqM)
 
